@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>工单详情 - 轻量工单管理平台</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/index.css">
+    <link rel="stylesheet" href="../css/detail.css">
+</head>
+<body class="list-page">
+
+    <aside class="sidebar">
+        <div class="sidebar-logo">LWO<span>M</span></div>
+        <ul class="sidebar-menu">
+            <li>
+                <a class="active" href="index.html">
+                    <svg viewBox = "0 0 24 24" fill = "none" stroke = "currentColor" stroke-width = "2" stroke-linecap = "round" > <line x1 = "4" y1 = "6" x2 = "20" y2 = "6" /> <line x1 = "4" y1 = "12" x2 = "20" y2 = "12" /> <line x1 = "4" y1 = "18" x2 = "20" y2 = "19" /> </svg>
+                    工单列表
+                </a>
+            </li>
+        </ul>
+    </aside>
+
+    <header class="topbar">
+        <div class="detail-head">
+            <a class="back-link" href="index.html">返回列表</a>
+            <h1 id="ticketNo">--</h1>
+            <span id="statusTag"></span>
+        </div>
+
+        <div class="topbar-right">
+            <span class="bell">
+                <svg viewBox = "0 0 24 24" fill = "none" stroke = "currentColor" stroke-width = "2" stroke-linecap = "round" stroke-linejoin = "round" > <path d = "M18 8A6 6 0 0 0 6 8c0 7-3
+                         9-3 9h18s-3-2-3-9" /> <path d = "M13.7 21a2 2 0 0 1-3.4 0" /> </svg >
+            </span>
+
+            <span class="user-chip">
+                <span class="avatar">
+                    <svg viewBox = "0 0 24 24" fill = "currentColor" > <circle cx = "12" cy = "8" r = "4" /> <path d = "M4 21c0-4 3.6-6.5 8-6.5s8
+                             2.5 8 6.5z" /> </svg >
+                </span>
+                <span id="userInfo">--</span>
+            </span>
+
+            <button class="logout-btn" id="logoutBtn">退出</button>
+        </div>
+    </header>
+
+    <main class="page-main detail-main">
+        <div class="detail-card">
+            <div class="detail-title" id="dTitle">--</div>
+
+            <div class="detail-grid">
+                <div class="detail-item">
+                    <span>工单类型</span><b id="dType">--</b>
+                </div>
+                <div class="detail-item">
+                    <span>优先级</span><b id="dPriority">--</b>
+                </div>
+                <div class="detail-item">
+                    <span>提交人</span><b id="dSubmitter">--</b>
+                </div>
+                <div class="detail-item">
+                    <span>处理人</span><b id="dHandler">--</b>
+                </div>
+                <div class="detail-item">
+                    <span>创建时间</span><b id="dCreated">--</b>
+                </div>
+                <div class="detail-item">
+                    <span>更新时间</span><b id="dUpdated">--</b>
+                </div>
+            </div>
+
+            <div class="detail-block">
+                <h3>工单描述</h3>
+                <p id="dDesc">--</p>
+            </div>
+        </div>
+
+        <div class="detail-card">
+            <h3 class="detail-sub">操作记录</h3>
+            <ul class="log-list" id="logList"></ul>
+        </div>
+
+        <div class="detail-actions" id="actionBar"></div>
+    </main>
+
+    <div class="modal-mask" id="assignMask">
+        <div class="modal-box">
+            <h3 id="assignTitle">分配工单</h3>
+            <select id="handlerSelect"></select>
+            <div class="modal-btns">
+                <button class="btn-plain" id="assignCancel">取消</button>
+                <button class="btn-primary" id="assignOk">确认</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="../js/index.js" defer></script>
+    <script src="../js/detail.js" defer></script>
+    
+</body>
+</html>
